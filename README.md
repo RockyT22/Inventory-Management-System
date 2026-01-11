@@ -9,7 +9,7 @@ A full-featured web-based inventory management system built with Django. Designe
 *This README.md was written with the help of AI (DeepSeek)*
 
 ## ✨ Live Demo
-🔗 **Demo Link:** [Add your deployed app link here if available]
+🔗 **Demo Link:** [https://github.com/RockyT22/Inventory-Management-System]
 👤 **Demo Credentials:**
 - Admin: `admin / admin123`
 - Staff: `staff / staff123`
